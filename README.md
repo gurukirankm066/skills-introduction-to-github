@@ -1,16 +1,29 @@
-# Introduction to GitHub
+# Welcome to your Lovable project
 
-<img src="https://octodex.github.com/images/Professortocat_v2.png" align="right" height="200px" />
+This project was built with [Lovable](https://lovable.dev).
 
-Hey gurukirankm066!
+## Build with Lovable
 
-Mona here. I'm done preparing your exercise. Hope you enjoy! 💚
+Open your project in the [Lovable editor](https://lovable.dev) and keep building.
 
-Remember, it's self-paced so feel free to take a break! ☕️
+- **Ship faster**: describe what you want to build and Lovable handles the code.
+- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
+- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
 
-[![](https://img.shields.io/badge/Go%20to%20Exercise-%E2%86%92-1f883d?style=for-the-badge&logo=github&labelColor=197935)](https://github.com/gurukirankm066/skills-introduction-to-github/issues/1)
+## Development
 
----
+Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
 
-&copy; 2025 GitHub &bull; [Code of Conduct](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md) &bull; [MIT License](https://gh.io/mit)
+```sh
+git clone <this-repository-url>
+cd <repository-name>
+npm i
+npm run dev
+```
 
+## Built with
+
+- TanStack Start
+- TypeScript
+- React
+- Tailwind CSS
